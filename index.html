@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InfoMargem — IEMA Imperatriz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="brand">
+        <img src="logoiema.png" alt="Logo IEMA" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">InfoMargem</span>
+          <span class="brand-sub">Informação e Sustentabilidade</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav">
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#pilares">Informações</a></li>
+          <li><a href="#comunidades">Comunidades</a></li>
+          <li><a href="#alertas">Alertas</a></li>
+          <li><a href="#ods">ODS</a></li>
+          <li><a href="#contato" class="nav-cta">Reportar Acidente</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="eyebrow">IEMA Imperatriz — Monitoramento Ambiental</span>
+      <h1 class="hero-title">Margem do Rio,<br>Centro da Atenção</h1>
+      <p class="hero-desc">Acompanhe em tempo real os impactos socioambientais da exploração de petróleo nas comunidades ribeirinhas do Maranhão.</p>
+      <div class="hero-actions">
+        <a href="#pilares" class="btn btn-primary">Explorar dados</a>
+        <a href="#contato" class="btn btn-ghost">Enviar alerta</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>role para baixo</span>
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- ===== NÚMEROS ===== -->
+  <section class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat">
+        <strong>+240</strong>
+        <span>Comunidades monitoradas</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat">
+        <strong>3 ODS</strong>
+        <span>Alinhados ao projeto</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat">
+        <strong>2026</strong>
+        <span>Ano de atuação ativa</span>
+      </div>
+      <div class="stat-divider" aria-hidden="true"></div>
+      <div class="stat">
+        <strong>24h</strong>
+        <span>Alertas em tempo real</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PILARES ===== -->
+  <section id="pilares" class="section pilares">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-label">Áreas de atuação</span>
+        <h2>O que o InfoMargem cobre</h2>
+        <p>Informação técnica, voz da comunidade e ação prática — os três pilares do monitoramento socioambiental.</p>
+      </div>
+
+      <div class="pilares-grid">
+        <article class="pilar-card">
+          <div class="pilar-icon"><i class="fa-solid fa-flask-vial"></i></div>
+          <h3>Informações Técnicas e Científicas</h3>
+          <ul>
+            <li>Avaliação de riscos ao ecossistema</li>
+            <li>Impactos na biodiversidade costeira</li>
+            <li>Medidas preventivas e protocolos</li>
+          </ul>
+          <a href="#informacoes" class="pilar-link">Ver detalhes <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="pilar-card">
+          <div class="pilar-icon"><i class="fa-solid fa-comments"></i></div>
+          <h3>Relatos das Comunidades</h3>
+          <ul>
+            <li>Depoimentos da população ribeirinha</li>
+            <li>Participação direta nas decisões</li>
+            <li>Histórias e vivências documentadas</li>
+          </ul>
+          <a href="#comunidades" class="pilar-link">Ver relatos <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="pilar-card pilar-card--highlight">
+          <div class="pilar-icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+          <h3>Alertas sobre Eventos Críticos</h3>
+          <ul>
+            <li>Notificações de risco ambiental</li>
+            <li>Resposta imediata a incidentes</li>
+            <li>Canal direto com órgãos públicos</li>
+          </ul>
+          <a href="#alertas" class="pilar-link">Ver alertas <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="pilar-card">
+          <div class="pilar-icon"><i class="fa-solid fa-screwdriver-wrench"></i></div>
+          <h3>Orientações Práticas</h3>
+          <ul>
+            <li>Procedimentos de emergência</li>
+            <li>Protocolos de segurança</li>
+            <li>Instruções de prevenção</li>
+          </ul>
+          <a href="#orientacoes" class="pilar-link">Ver orientações <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="pilar-card">
+          <div class="pilar-icon"><i class="fa-solid fa-globe"></i></div>
+          <h3>Conexão com os ODS</h3>
+          <ul>
+            <li>ODS 14 — Vida na Água</li>
+            <li>ODS 16 — Paz, Justiça e Instituições</li>
+            <li>Educação e consciência ambiental</li>
+          </ul>
+          <a href="#ods" class="pilar-link">Ver ODS <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+
+        <article class="pilar-card">
+          <div class="pilar-icon"><i class="fa-solid fa-newspaper"></i></div>
+          <h3>Notícias sobre Licitação</h3>
+          <ul>
+            <li>Debates com especialistas e ambientalistas</li>
+            <li>Atualizações sobre EIA-RIMA</li>
+            <li>Transparência nos processos públicos</li>
+          </ul>
+          <a href="#noticias" class="pilar-link">Ver notícias <i class="fa-solid fa-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ANÁLISE COM VÍDEO ===== -->
+  <section class="section analise">
+    <div class="analise-inner">
+      <div class="analise-video">
+        <iframe width="100%" height="320" src="https://www.youtube.com/embed/NjQ8yhaJguM?autoplay=1&mute=1&si=KyoD7UdneWS4LVgn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+
+      <div class="analise-content">
+        <span class="section-label">Análise de impacto</span>
+        <h2>Efeitos da Exploração de Petróleo nos Ecossistemas</h2>
+        <p>Vazamentos, degradação de habitats e ameaça à biodiversidade marinha são consequências documentadas da exploração petrolífera em zonas costeiras sensíveis.</p>
+        <p>O InfoMargem monitora essas ocorrências e as conecta às comunidades mais afetadas, promovendo prevenção e ampliando a consciência coletiva sobre os riscos.</p>
+        <div class="analise-tags">
+          <span class="tag">Ecossistema marinho</span>
+          <span class="tag">Biodiversidade</span>
+          <span class="tag">Prevenção</span>
+          <span class="tag">Monitoramento</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ODS ===== -->
+  <section id="ods" class="section ods-section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-label">Agenda 2030</span>
+        <h2>Alinhamento com os ODS</h2>
+        <p>O InfoMargem contribui diretamente para três Objetivos de Desenvolvimento Sustentável da ONU.</p>
+      </div>
+      <div class="ods-grid">
+        <div class="ods-card ods-14">
+          <div class="ods-number">14</div>
+          <h3>Vida na Água</h3>
+          <p>Proteger ecossistemas marinhos e costeiros frente às atividades de exploração de petróleo.</p>
+        </div>
+        <div class="ods-card ods-16">
+          <div class="ods-number">16</div>
+          <h3>Paz, Justiça e Instituições</h3>
+          <p>Garantir transparência, acesso à informação ambiental e participação cidadã ativa.</p>
+        </div>
+        <div class="ods-card ods-4">
+          <div class="ods-number">4</div>
+          <h3>Educação de Qualidade</h3>
+          <p>Promover conscientização e educação ambiental nas comunidades afetadas pelo processo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ALERTA ===== -->
+  <section id="contato" class="section alerta-section">
+    <div class="alerta-inner">
+      <div class="alerta-info-col">
+        <span class="section-label">Canal cidadão</span>
+        <h2>Reporte um Acidente Ambiental</h2>
+        <p>Observou algo suspeito próximo às margens dos rios ou na costa? Envie um alerta e contribua com o monitoramento coletivo.</p>
+
+        <div class="alerta-contatos">
+          <div class="contato-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Imperatriz, Maranhão — Brasil</span>
+          </div>
+          <div class="contato-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>contato@infomargem.iema.ma.gov.br</span>
+          </div>
+          <div class="contato-item">
+            <i class="fa-solid fa-circle-info"></i>
+            <span>Este formulário é ilustrativo. Nenhum dado será enviado.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="alerta-form-col">
+        <form class="alerta-form" onsubmit="return false;">
+          <div class="form-group">
+            <label for="nome">Nome completo</label>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="local">Local do acidente</label>
+            <input type="text" id="local" name="local" placeholder="Ex: Margem do Rio Tocantins, Estreito-MA" />
+          </div>
+          <div class="form-group">
+            <label for="tipo">Tipo de ocorrência</label>
+            <select id="tipo" name="tipo">
+              <option value="" disabled selected>Selecione o tipo</option>
+              <option>Vazamento de óleo</option>
+              <option>Poluição da água</option>
+              <option>Mortandade de animais</option>
+              <option>Queimada irregular</option>
+              <option>Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="descricao">Descrição do ocorrido</label>
+            <textarea id="descricao" name="descricao" rows="4" placeholder="Descreva o que você observou..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" disabled>
+            <i class="fa-solid fa-paper-plane"></i> Enviar alerta (simulação)
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">InfoMargem</span>
+        <p>Plataforma de monitoramento socioambiental desenvolvida no IEMA Imperatriz — Maranhão.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#pilares">Informações</a></li>
+          <li><a href="#ods">ODS</a></li>
+          <li><a href="#contato">Reportar</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Política de privacidade</a></li>
+          <li><a href="#">Termos de uso</a></li>
+          <li><a href="#">Acessibilidade</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 InfoMargem — IEMA Imperatriz. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
